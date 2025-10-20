@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Formulario</title>
+</head>
+<body>
+    <div class="formulario">
+        <div class="title">
+            <h1>Ejemplo de Formulario Simple HTML</h1>
+            <p>Por favor digite la siguiente informacion para ingresar</p>
+        </div>
+        <form action="/manejarFormulario" method="POST">
+            <label for="usuario">Usuario:</label>
+            <input type="text" id="usuario" name="usuario" placeholder="Tu usuario" required><br>
+
+            <label for="pwd">Contraseña:</label>
+            <input type="password" id="pwd" name="pwd" required><br>
+
+            <label>Sexo:</label> <br>
+
+            <div class ="sexo">
+                <label for="hombre">Hombre</label>
+                <input type="radio" id="hombre" name="sexo" value="hombre" required>
+
+                <label for="mujer">Mujer</label>
+                <input type="radio" id="mujer" name="sexo" value="mujer" required><br>
+            </div>
+
+            <label for="pais">País:</label>
+            <select name="pais" id="pais" required>
+                <option aria-placeholder="Pais"></option>
+                <option value="COL">Colombia</option>
+                <option value="USA">Estados Unidos</option>
+                <option value="CAN">Canada</option>
+                <option value="MEX">Colombia</option>
+                <option value="other">Otro</option>
+            </select><br>
+
+            <label for="terminos">Aceptas los términos: </label>
+            <input type="checkbox" id="terminos" name="terminos" value="aceptar" required><br>
+
+            <input type="submit" value="Enviar!">
+        </form>
+        <p>
+            <a href="https://google.com.mx">¡Este enlace te lleva a Google!</a>
+        </p>
+        <p>
+            <a href="https://www.uniminuto.edu">¡Este enlace te lleva a la página principal de la Universidad!</a>
+        </p>
+    </div>
+
+<script>
+document.querySelector('form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('¡Formulario enviado correctamente!');
+});
+</script>
+
+</body>
+</html>
